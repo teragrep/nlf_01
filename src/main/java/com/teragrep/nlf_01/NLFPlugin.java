@@ -244,6 +244,15 @@ public final class NLFPlugin implements Plugin {
                 eventTypes
                         .add(new ContainerAppLogsWithCategoryType(parsedEvent, realHostname, componentNameForPartitions));
             }
+            else if (
+                jsonObject.containsKey("resourceId") && jsonObject
+                        .get("resourceId")
+                        .getValueType()
+                        .equals(JsonValue.ValueType.STRING)
+                        && jsonObject.getString("resourceId").contains("MICROSOFT.DATABRICKS")
+            ) {
+                eventTypes.add(new DefaultEventTypeWithCategory(parsedEvent, realHostname, componentNameForPartitions));
+            }
         }
 
         if (eventTypes.isEmpty()) {

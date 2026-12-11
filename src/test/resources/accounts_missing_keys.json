@@ -1,0 +1,18 @@
+{
+  "Host": "host-1",
+  "identity": "{}",
+  "operationName": "job-operation",
+  "operationVersion": "operationversion-1",
+  "properties": {
+    "ContainerAppName": "container-app-name",
+    "ContainerGroupId": "container-group-id",
+    "ContainerGroupName": "container-group-name",
+    "ContainerId": "container-id",
+    "ContainerImage": "container-image",
+    "ContainerName": "container-name",
+    "EnvironmentName": "container-app-environment",
+    "Log": "log-message",
+    "RevisionName": "revision-1",
+    "Stream": "stream-1"
+  }
+}
